@@ -172,6 +172,24 @@ window.CLUB = {
              resultats: ["resultats/maxim-1.jpg?v=66", "resultats/maxim-2.jpg?v=66", "resultats/maxim-5.jpg?v=65", "resultats/maxim-6.jpg?v=65", "resultats/maxim-7.jpg?v=65", "resultats/maxim-8.jpg?v=65", "resultats/maxim-9.jpg?v=68", "resultats/maxim-10.jpg?v=68", "resultats/thomas-2.jpg?v=98", "resultats/maxim-membre.jpg?v=98"],
              resultatsTitre: "Ce que les membres m'écrivent.",
              resultatsSous: "Touche une capture pour l'agrandir." },
+    antoine: { prenom: "Antoine", nom: "Antoine Chotin", handle: "a7ntoine_c", abonnes: "", certifie: true, photo: "antoine.jpg?v=1", lien: "https://ig.me/m/a7ntoine_c",   // page créée le 12/12 (demande Tony, même modèle que Maxim et Mila) ; profil Insta vérifié le 12/12 : « Antoine Chotin (@a7ntoine_c) » ; certification demandée par Tony ; photo de profil reçue le 12/12 (capture de son rond Insta, recadrée sur le visage)
+             video: "Ojo68uVpqrw",                                   // sa VSL (reçue le 12/12, titre YouTube « 11 décembre 2026 », identifiée par les sous-titres : « Si je pouvais retourner un an en arrière... »)
+             faqVideos: ["jn53zBZCsrY", "cWgGi2OagWA", "5OFCl583zn0", "JMLSZITYdy0"],   // piège, pour qui, peu de temps, compétences (titres YouTube tous « 11 décembre 2026 » : ordre vérifié aux sous-titres le 12/12)
+             accent: "#E8954A", accent2: "#F5C77E",                 // DA cuivre + sable (choisie le 12/12, couleur libre et en accord avec le fond boisé de ses vidéos ; à valider par Tony)
+             theme: { bg: "#0f0a07", surface: "#18110c", surface2: "#201710", line: "#33251a", line2: "#4a3524" },
+             temoignages: [
+               { prenom: "Maxim", sous: "Membre Unlock", fichier: "temoignages/mila-t1.mp4?v=75" },
+               { prenom: "Mila", sous: "Membre Unlock", fichier: "temoignages/maxim-t1.mp4?v=75" },
+               { prenom: "Ilhan", sous: "Membre Unlock", fichier: "temoignages/maxim-t2.mp4?v=75" },
+               { prenom: "André", sous: "Membre Unlock", fichier: "temoignages/maxim-t3.mp4?v=75" },
+               { prenom: "Pierre", sous: "Membre Unlock", fichier: "temoignages/pierre-t1.mp4?v=94" },
+               { prenom: "Ilona", sous: "Membre Unlock", fichier: "temoignages/ilona-t1.mp4?v=96" },
+               { prenom: "Kélian", sous: "Membre Unlock", fichier: "temoignages/kelian-t1.mp4?v=97" },
+               { prenom: "Jules", sous: "Membre Unlock", fichier: "temoignages/jules-t1.mp4?v=97" },
+             ],
+             resultats: ["resultats/maxim-1.jpg?v=66", "resultats/maxim-2.jpg?v=66", "resultats/maxim-5.jpg?v=65", "resultats/maxim-6.jpg?v=65", "resultats/maxim-7.jpg?v=65", "resultats/maxim-8.jpg?v=65", "resultats/maxim-9.jpg?v=68", "resultats/maxim-10.jpg?v=68", "resultats/thomas-2.jpg?v=98", "resultats/maxim-membre.jpg?v=98"],
+             resultatsTitre: "Ce que les membres m'écrivent.",
+             resultatsSous: "Touche une capture pour l'agrandir." },
     tony:  { prenom: "Tony",  nom: "Tony Rande",    handle: "",              abonnes: "",    photo: "",          lien: "https://ig.me/m/tonyconsulting.fr", mlm: "" },   // handle, abonnés, photo et lien MLM à compléter
   },
 
